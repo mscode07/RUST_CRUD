@@ -1,5 +1,3 @@
-
-
 use axum::{Json, Router, debug_handler, routing::{get, post}};
 
 #[tokio:: main]
@@ -11,8 +9,6 @@ let address = "0.0.0.0:3000";
 let listener=tokio::net::TcpListener::bind(address).await.unwrap();
 axum::serve(listener, app).await.unwrap();
 }
-
-
 
 #[derive(Debug,serde::Serialize)]
 struct Vehical{
